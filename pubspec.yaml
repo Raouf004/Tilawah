@@ -1,0 +1,55 @@
+name: audio_app
+description: "A Flutter audio application with biometric security and Firebase."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase & Auth
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+
+  # Security & Biometrics
+  local_auth: ^2.3.0
+
+  # Audio Features
+  just_audio: ^0.9.44
+  app_settings: ^5.1.1
+  audio_session: ^0.1.25
+
+  # UI & Data
+  fl_chart: ^0.70.0
+  shared_preferences: ^2.5.2
+  http: ^1.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1  # Add this line
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/iconn.png"  # Your icon image
+  adaptive_icon_background: "#6C3DE1"  # Background color for Android adaptive icon
+  adaptive_icon_foreground: "assets/images/icon.png"  # Optional: foreground image
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/chame.mp3
+    - assets/images/logo.png
+    - assets/images/quran.jpg
+    - assets/images/icon.png
+    - assets/images/iconn.png
+

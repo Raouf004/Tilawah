@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557283388507",
+    "project_id": "audioappraouf",
+    "storage_bucket": "audioappraouf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557283388507:android:6c94862507a1fa7c97e37e",
+        "android_client_info": {
+          "package_name": "com.example.audio_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeCkMbVEKyW0rvjOgoZMf0yXFNdNKf9Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
